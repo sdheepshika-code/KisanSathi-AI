@@ -1,0 +1,6 @@
+{
+  "name": "KhetRakshak AI",
+  "description": "Autonomous multi-agent agricultural risk analysis, intervention ROI optimization, and farmer-approved recovery orchestration for smallholder farmers and FPOs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
