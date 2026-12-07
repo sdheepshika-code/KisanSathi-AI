@@ -1,4 +1,4 @@
-# KhetRakshak AI 🌾🛡️
+# KisanSathi AI 🌾🛡️
 
 **Autonomous Multi-Agent Agricultural Risk & Loss-Recovery Orchestrator**
 
