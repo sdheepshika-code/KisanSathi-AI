@@ -2,7 +2,7 @@
 
 **Autonomous Multi-Agent Agricultural Risk & Loss-Recovery Orchestrator**
 
-KhetRakshak AI helps smallholder farmers, Farmer Producer Organisations (FPOs), and agricultural cooperatives detect impending crop, weather, and market threats early, evaluate cost-vs-benefit interventions, and coordinate farmer-approved recovery logistics before preventable financial losses occur.
+KisanSathi AI helps smallholder farmers, Farmer Producer Organisations (FPOs), and agricultural cooperatives detect impending crop, weather, and market threats early, evaluate cost-vs-benefit interventions, and coordinate farmer-approved recovery logistics before preventable financial losses occur.
 
 ---
 
